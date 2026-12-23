@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23T17:46:23.340867+00:00",
+  "updated_at": "2026-12-23T22:40:08.111301+00:00",
   "source": "Finnhub",
   "stocks": [
     {
       "symbol": "AAPL",
-      "price": 341.92,
-      "change_percent": 0.1113,
+      "price": 342.43,
+      "change_percent": 0.2606,
       "previous_close": 341.54,
-      "quote_timestamp": 1798047963
+      "quote_timestamp": 1798059600
     },
     {
       "symbol": "MSFT",
-      "price": 458.42,
-      "change_percent": -0.1068,
+      "price": 460.21,
+      "change_percent": 0.2833,
       "previous_close": 458.91,
-      "quote_timestamp": 1798047965
+      "quote_timestamp": 1798059600
     },
     {
       "symbol": "NVDA",
-      "price": 137.89,
-      "change_percent": 2.1937,
+      "price": 140.81,
+      "change_percent": 4.3578,
       "previous_close": 134.93,
-      "quote_timestamp": 1798047965
+      "quote_timestamp": 1798059600
     },
     {
       "symbol": "AMD",
-      "price": 476.88,
-      "change_percent": 0.2607,
+      "price": 487.62,
+      "change_percent": 2.5187,
       "previous_close": 475.64,
-      "quote_timestamp": 1798047964
+      "quote_timestamp": 1798059600
     },
     {
       "symbol": "TSLA",
-      "price": 393.42,
-      "change_percent": 0.3213,
+      "price": 394.02,
+      "change_percent": 0.4743,
       "previous_close": 392.16,
-      "quote_timestamp": 1798047964
+      "quote_timestamp": 1798059600
     }
   ]
 }
